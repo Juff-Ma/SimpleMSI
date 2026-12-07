@@ -109,20 +109,13 @@ public class MsiEngine(PrintContext print = default)
             Version = config.General.GetVersion() ??
                           throw new ArgumentException("Version is not valid", nameof(config)),
             Scope = scope,
-            UI = config.General.GetWixUiMode() ?? 
+            UI = config.General.GetWixUiMode() ??
                  throw new ArgumentException("UI Mode is not valid", nameof(config)),
 
             Description = config.Metadata?.Description ?? string.Empty,
             MajorUpgrade = upgrade,
             CustomIdAlgorithm =
-                entity =>
-                {
-                    if (entity is Dir)
-                    {
-                        return $"SIMPLEMSI_{WixEntity.IncrementalIdFor(entity)}";
-                    }
-                    return null;
-                }
+                entity => entity is Dir ? $"SIMPLEMSI_{WixEntity.IncrementalIdFor(entity)}" : null
         };
 
         _msi.ResolveWildCards();
