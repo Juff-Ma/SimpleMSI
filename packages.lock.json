@@ -4,11 +4,11 @@
     "net10.0-windows7.0": {
       "DotMake.CommandLine": {
         "type": "Direct",
-        "requested": "[3.7.0, )",
-        "resolved": "3.7.0",
-        "contentHash": "t7DvPCfFPd8Hz5Xk7zopOj7kG7ubRkQc2U47fiI3/SCircEDKBoyQBzoqrUokyl0KpU66u9ri486iG1s1sc/oA==",
+        "requested": "[3.8.0, )",
+        "resolved": "3.8.0",
+        "contentHash": "jGxILZ1wLXBfr+/zOToPQgApmdTYKJHSL7slz5LVX7MTcYb8tVQJa36N2JPTi3VthvNH1Kcz4VhkPDVxQYg2Og==",
         "dependencies": {
-          "System.CommandLine": "[2.0.11, 3.0.0)"
+          "System.CommandLine": "[3.0.0, 4.0.0)"
         }
       },
       "MinVer": {
@@ -19,30 +19,30 @@
       },
       "Tomlyn": {
         "type": "Direct",
-        "requested": "[2.10.1, )",
-        "resolved": "2.10.1",
-        "contentHash": "ykjOY3IpYmC4SpPcAZRTl/w2jTmhPMDydHq8xcV7tTBAQ22nKBsOkPqauIrZlMjHm03cmKfV23UOPscKp+J4Og=="
+        "requested": "[2.11.1, )",
+        "resolved": "2.11.1",
+        "contentHash": "ePC5kPidQngNoOi7jCDeRo5hbXS5uV3o4CAzz5QaxkDo1IhgM0QtGinuI03tqj8/Dl/FigRG4gRiatUsV3pcrA=="
       },
       "WixSharp.Core": {
         "type": "Direct",
-        "requested": "[2.14.1, )",
-        "resolved": "2.14.1",
-        "contentHash": "YTINiCKve/VspfouS/1YZSSuM/86mmf8D0PlRDBfJlshbnC+3tmAvlDU45izsxa6hHC7fMG4v6DZKrBJtMAh1w==",
+        "requested": "[2.15.0, )",
+        "resolved": "2.15.0",
+        "contentHash": "1s8LD1WDHnNNz30CVoFaAAwIJJexZghnrqsXL+/2E9/Astk45Q1bKVndZYJmSeoCfgkPYRCLIkAJ+SnwHMhM3Q==",
         "dependencies": {
-          "WixSharp.Msi.Core": "2.14.1",
+          "WixSharp.Msi.Core": "2.15.0",
           "WixToolset.Dtf.WindowsInstaller": "4.0.4",
           "WixToolset.Mba.Core": "4.0.4"
         }
       },
       "System.CommandLine": {
         "type": "Transitive",
-        "resolved": "2.0.11",
-        "contentHash": "Pmg3/T0M37ZS3ovwPHtfBNTCdqNpnxo+tnZMg8JDHVR0qD8KwcPUKlheEiZysb1En8IyH7yDoa9QDq97Ny/vhQ=="
+        "resolved": "3.0.0",
+        "contentHash": "swNpSTl0iYJeBuvYYfaY+VxzZ5YC8wklwkqDCNOq2aTQqJzjauJfh/O3Zw93nwxspWrxvZTjT45f8VPR0ParEA=="
       },
       "WixSharp.Msi.Core": {
         "type": "Transitive",
-        "resolved": "2.14.1",
-        "contentHash": "OFGzsojB7A8NQ5tNKi+vWPY2wOMS53FWL1W9+YAjqgJm5REX1ggBQpEUCOJaJ0/y/QMzxSpn5Dqs0Q4J/gLEFA=="
+        "resolved": "2.15.0",
+        "contentHash": "pNqtteG+w50PdVpfOgjmvKbpeO9o5MKZe2czoSCbSSH/z/iGMR5Al6NHrqSY/HZPYYwiZDDuFPW7e7Hix2VL4Q=="
       },
       "WixToolset.Dtf.WindowsInstaller": {
         "type": "Transitive",
